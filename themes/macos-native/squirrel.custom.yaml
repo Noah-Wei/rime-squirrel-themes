@@ -1,0 +1,98 @@
+# encoding: utf-8
+# ------------------------------------------------------------------------------
+# Rime 鼠须管（Squirrel）皮肤配置：仿 macOS 原生样式（macOS Native Style）
+# 适用平台：macOS（Rime Squirrel 0.15+ / 1.0+）
+# 放置路径：~/Library/Rime/squirrel.custom.yaml
+# 生效方式：保存后点击菜单栏鼠须管图标 ->「重新部署」（Control + Option + `）
+# 说明：采用 Rime 非破坏性补丁路径语法（/），不会覆盖默认配置中的其他皮肤与 app_options
+# 颜色格式：0xBBGGRR（蓝 + 绿 + 红，注意非 RGB 顺序）
+# ------------------------------------------------------------------------------
+
+patch:
+  # 启用亮色与暗色皮肤（自动跟随 macOS 系统外观切换）
+  style/color_scheme: macos_native_light
+  style/color_scheme_dark: macos_native_dark
+
+  # ==================== 仿 macOS 原生亮色 ====================
+  preset_color_schemes/macos_native_light:
+    name: "仿 macOS 原生亮色 / macOS Native Light"
+    author: "Noah-Wei"
+
+    # ---------- 布局与字体 ----------
+    font_face: "PingFangSC"           # macOS 默认苹方字体
+    font_point: 16
+    label_font_face: "PingFangSC"
+    label_font_point: 12
+    comment_font_face: "PingFangSC"
+    comment_font_point: 16
+    candidate_format: "%c\u2005%@\u2005"  # 兼容 Squirrel 0.16 与 1.0+（1.0+ 亦支持 [label]/[candidate]/[comment]）
+    candidate_list_layout: linear     # 横排线性候选栏
+    text_orientation: horizontal      # 水平排版
+    inline_preedit: true              # 拼音编码内嵌在输入框中
+
+    # ---------- 窗口样式 ----------
+    translucency: false               # 纯色背景，边界锐利清晰
+    mutual_exclusive: false
+    border_height: 1
+    border_width: 1
+    corner_radius: 5
+    hilited_corner_radius: 5
+    line_spacing: 5
+    spacing: 10
+    color_space: srgb
+
+    # ---------- 颜色设置（0xBBGGRR） ----------
+    back_color: 0xFFFFFF                    # 候选栏背景（纯白）
+    candidate_back_color: 0xFFFFFF          # 候选词背景（纯白）
+    hilited_candidate_back_color: 0xD75A00  # 高亮候选背景（RGB #005AD7 经典 macOS 蓝）
+    label_color: 0x999999                   # 候选序号颜色
+    hilited_candidate_label_color: 0xFFFFFF # 高亮序号颜色
+    candidate_text_color: 0x3C3C3C          # 普通候选词文字
+    hilited_candidate_text_color: 0xFFFFFF  # 高亮候选词文字
+    comment_text_color: 0x999999            # 注释/提示词文字
+    hilited_comment_text_color: 0xFFFFFF    # 高亮注释文字
+    text_color: 0x424242                    # 编码区文字颜色
+    hilited_text_color: 0xFFFFFF            # 高亮编码文字颜色
+    border_color: 0xFFFFFF                  # 边框颜色
+
+  # ==================== 仿 macOS 原生暗色 ====================
+  preset_color_schemes/macos_native_dark:
+    name: "仿 macOS 原生暗色 / macOS Native Dark"
+    author: "Noah-Wei"
+
+    # ---------- 布局与字体 ----------
+    font_face: "PingFangSC"
+    font_point: 16
+    label_font_face: "PingFangSC"
+    label_font_point: 12
+    comment_font_face: "PingFangSC"
+    comment_font_point: 16
+    candidate_format: "%c\u2005%@\u2005"
+    candidate_list_layout: linear
+    text_orientation: horizontal
+    inline_preedit: true
+
+    # ---------- 窗口样式 ----------
+    translucency: false
+    mutual_exclusive: false
+    border_height: 1
+    border_width: 1
+    corner_radius: 5
+    hilited_corner_radius: 5
+    line_spacing: 5
+    spacing: 10
+    color_space: srgb
+
+    # ---------- 颜色设置（0xBBGGRR） ----------
+    back_color: 0x1F1E2D                    # 候选栏深色背景（RGB #2D1E1F）
+    candidate_back_color: 0x1F1E2D          # 候选词背景
+    hilited_candidate_back_color: 0xD75A00  # 高亮候选背景（RGB #005AD7 经典 macOS 蓝）
+    label_color: 0x999999                   # 候选序号颜色
+    hilited_candidate_label_color: 0xFFFFFF # 高亮序号颜色
+    candidate_text_color: 0xE9E9EA          # 普通候选词文字
+    hilited_candidate_text_color: 0xFFFFFF  # 高亮候选词文字
+    comment_text_color: 0x999999            # 注释/提示词文字
+    hilited_comment_text_color: 0x999999    # 高亮注释文字
+    text_color: 0x808080                    # 编码区文字颜色
+    hilited_text_color: 0xFFFFFF            # 高亮编码文字颜色
+    border_color: 0x050505                  # 深色边框

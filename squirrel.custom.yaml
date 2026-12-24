@@ -1,0 +1,153 @@
+# encoding: utf-8
+# ------------------------------------------------------------------------------
+# Rime 鼠须管（Squirrel）皮肤合集配置（All-in-One）
+# 适用平台：macOS（Rime Squirrel 0.15+ / 1.0+）
+# 放置路径：~/Library/Rime/squirrel.custom.yaml
+# 生效方式：保存后点击菜单栏鼠须管图标 ->「重新部署」（Control + Option + `）
+#
+# 可选皮肤方案 ID（支持跟随 macOS 亮色 / 暗色模式自动切换）：
+#   1. 仿搜狗默认样式：sogou_light / sogou_dark
+#   2. 仿 macOS 原生样式：macos_native_light / macos_native_dark
+#
+# 说明：采用 Rime 非破坏性补丁路径语法（/），不会覆盖 squirrel.yaml 中其他内置皮肤与 app_options
+# ------------------------------------------------------------------------------
+
+patch:
+  # ==================== 切换当前生效皮肤 ====================
+  # 方案 1：仿搜狗默认样式（默认启用）
+  style/color_scheme: sogou_light
+  style/color_scheme_dark: sogou_dark
+
+  # 方案 2：仿 macOS 原生样式（如需切换，注释上方两行并取消下方两行注释）
+  # style/color_scheme: macos_native_light
+  # style/color_scheme_dark: macos_native_dark
+
+  # ==================== 1. 仿搜狗默认样式（Sogou Style） ====================
+  preset_color_schemes/sogou_light:
+    name: "仿搜狗亮色 / Sogou Light"
+    author: "Noah-Wei"
+    font_face: "PingFang SC"
+    font_point: 15.6
+    label_font_point: 13.0
+    candidate_list_layout: linear
+    text_orientation: horizontal
+    inline_preedit: true
+    translucency: true
+    corner_radius: 10.0
+    hilited_corner_radius: 8.0
+    border_height: -3.0
+    border_width: -3.0
+    line_spacing: 8.0
+    base_offset: 6.0
+    shadow_size: 3.0
+    color_space: display_p3
+    back_color: 0xF0FFFFFF
+    candidate_text_color: 0xFF000000
+    comment_text_color: 0xFF666666
+    label_color: 0xFF888888
+    hilited_candidate_back_color: 0xFF007AFF
+    hilited_candidate_text_color: 0xFFFFFFFF
+    hilited_comment_text_color: 0xFFFFFFFF
+    hilited_candidate_label_color: 0xFFFFFFFF
+    text_color: 0xFF333333
+    hilited_text_color: 0xFFFFFFFF
+
+  preset_color_schemes/sogou_dark:
+    name: "仿搜狗暗色 / Sogou Dark"
+    author: "Noah-Wei"
+    font_face: "PingFang SC"
+    font_point: 15.6
+    label_font_point: 13.0
+    candidate_list_layout: linear
+    text_orientation: horizontal
+    inline_preedit: true
+    translucency: true
+    corner_radius: 10.0
+    hilited_corner_radius: 8.0
+    border_height: -3.0
+    border_width: -3.0
+    line_spacing: 8.0
+    base_offset: 6.0
+    shadow_size: 3.0
+    color_space: display_p3
+    back_color: 0xF0282828
+    candidate_text_color: 0xFFFFFFFF
+    comment_text_color: 0xFFBBBBBB
+    label_color: 0xFFAAAAAA
+    hilited_candidate_back_color: 0xFF007AFF
+    hilited_candidate_text_color: 0xFFFFFFFF
+    hilited_comment_text_color: 0xFFFFFFFF
+    hilited_candidate_label_color: 0xFFFFFFFF
+    text_color: 0xFFDDDDDD
+    hilited_text_color: 0xFFFFFFFF
+
+  # ==================== 2. 仿 macOS 原生样式（macOS Native Style） ====================
+  preset_color_schemes/macos_native_light:
+    name: "仿 macOS 原生亮色 / macOS Native Light"
+    author: "Noah-Wei"
+    font_face: "PingFangSC"
+    font_point: 16
+    label_font_face: "PingFangSC"
+    label_font_point: 12
+    comment_font_face: "PingFangSC"
+    comment_font_point: 16
+    candidate_format: "%c\u2005%@\u2005"
+    candidate_list_layout: linear
+    text_orientation: horizontal
+    inline_preedit: true
+    translucency: false
+    mutual_exclusive: false
+    border_height: 1
+    border_width: 1
+    corner_radius: 5
+    hilited_corner_radius: 5
+    line_spacing: 5
+    spacing: 10
+    color_space: srgb
+    back_color: 0xFFFFFF
+    candidate_back_color: 0xFFFFFF
+    hilited_candidate_back_color: 0xD75A00
+    label_color: 0x999999
+    hilited_candidate_label_color: 0xFFFFFF
+    candidate_text_color: 0x3C3C3C
+    hilited_candidate_text_color: 0xFFFFFF
+    comment_text_color: 0x999999
+    hilited_comment_text_color: 0xFFFFFF
+    text_color: 0x424242
+    hilited_text_color: 0xFFFFFF
+    border_color: 0xFFFFFF
+
+  preset_color_schemes/macos_native_dark:
+    name: "仿 macOS 原生暗色 / macOS Native Dark"
+    author: "Noah-Wei"
+    font_face: "PingFangSC"
+    font_point: 16
+    label_font_face: "PingFangSC"
+    label_font_point: 12
+    comment_font_face: "PingFangSC"
+    comment_font_point: 16
+    candidate_format: "%c\u2005%@\u2005"
+    candidate_list_layout: linear
+    text_orientation: horizontal
+    inline_preedit: true
+    translucency: false
+    mutual_exclusive: false
+    border_height: 1
+    border_width: 1
+    corner_radius: 5
+    hilited_corner_radius: 5
+    line_spacing: 5
+    spacing: 10
+    color_space: srgb
+    back_color: 0x1F1E2D
+    candidate_back_color: 0x1F1E2D
+    hilited_candidate_back_color: 0xD75A00
+    label_color: 0x999999
+    hilited_candidate_label_color: 0xFFFFFF
+    candidate_text_color: 0xE9E9EA
+    hilited_candidate_text_color: 0xFFFFFF
+    comment_text_color: 0x999999
+    hilited_comment_text_color: 0x999999
+    text_color: 0x808080
+    hilited_text_color: 0xFFFFFF
+    border_color: 0x050505

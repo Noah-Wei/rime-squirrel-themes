@@ -1,0 +1,86 @@
+# encoding: utf-8
+# ------------------------------------------------------------------------------
+# Rime 鼠须管（Squirrel）皮肤配置：仿搜狗默认样式（Sogou Style）
+# 适用平台：macOS（Rime Squirrel 0.15+ / 1.0+）
+# 放置路径：~/Library/Rime/squirrel.custom.yaml
+# 生效方式：保存后点击菜单栏鼠须管图标 ->「重新部署」（Control + Option + `）
+# 说明：采用 Rime 非破坏性补丁路径语法（/），不会覆盖默认配置中的其他皮肤与 app_options
+# 颜色格式：0xAABBGGRR（透明度 + 蓝 + 绿 + 红，注意非 RGB 顺序）
+# ------------------------------------------------------------------------------
+
+patch:
+  # 启用亮色与暗色皮肤（自动跟随 macOS 系统外观切换）
+  style/color_scheme: sogou_light
+  style/color_scheme_dark: sogou_dark
+
+  # ==================== 仿搜狗亮色 ====================
+  preset_color_schemes/sogou_light:
+    name: "仿搜狗亮色 / Sogou Light"
+    author: "Noah-Wei"
+
+    # ---------- 布局与字体 ----------
+    font_face: "PingFang SC"        # 系统苹方字体，高分屏清晰锐利
+    font_point: 15.6                # 候选词字号（仿搜狗默认约 15~16）
+    label_font_point: 13.0          # 候选序号字号（1. 2. 3.）
+    candidate_list_layout: linear   # 横排线性候选栏（stacked 为竖排堆叠）
+    text_orientation: horizontal    # 水平排版
+    inline_preedit: true            # 拼音编码内嵌在输入框中
+
+    # ---------- 窗口样式 ----------
+    translucency: true              # 半透明毛玻璃效果（贴合 macOS 原生质感）
+    corner_radius: 10.0             # 候选栏外框圆角
+    hilited_corner_radius: 8.0      # 高亮候选项圆角
+    border_height: -3.0             # 负值收缩内边距并隐藏生硬边框
+    border_width: -3.0
+    line_spacing: 8.0               # 行间距
+    base_offset: 6.0                # 文字基线垂直偏移
+    shadow_size: 3.0                # 高亮区域轻微立体阴影
+    color_space: display_p3         # Display P3 广色域
+
+    # ---------- 颜色设置（0xAABBGGRR） ----------
+    back_color: 0xF0FFFFFF                  # 半透明纯白背景
+    candidate_text_color: 0xFF000000        # 普通候选词文字（黑）
+    comment_text_color: 0xFF666666          # 注释/提示词文字（深灰）
+    label_color: 0xFF888888                 # 候选序号颜色（中灰）
+    hilited_candidate_back_color: 0xFF007AFF  # 高亮候选背景（RGB #FF7A00 搜狗橙）
+    hilited_candidate_text_color: 0xFFFFFFFF  # 高亮候选文字（白）
+    hilited_comment_text_color: 0xFFFFFFFF    # 高亮注释文字（白）
+    hilited_candidate_label_color: 0xFFFFFFFF # 高亮序号颜色（白）
+    text_color: 0xFF333333                  # 编码区文字颜色
+    hilited_text_color: 0xFFFFFFFF          # 高亮编码文字颜色
+
+  # ==================== 仿搜狗暗色 ====================
+  preset_color_schemes/sogou_dark:
+    name: "仿搜狗暗色 / Sogou Dark"
+    author: "Noah-Wei"
+
+    # ---------- 布局与字体 ----------
+    font_face: "PingFang SC"
+    font_point: 15.6
+    label_font_point: 13.0
+    candidate_list_layout: linear
+    text_orientation: horizontal
+    inline_preedit: true
+
+    # ---------- 窗口样式 ----------
+    translucency: true
+    corner_radius: 10.0
+    hilited_corner_radius: 8.0
+    border_height: -3.0
+    border_width: -3.0
+    line_spacing: 8.0
+    base_offset: 6.0
+    shadow_size: 3.0
+    color_space: display_p3
+
+    # ---------- 颜色设置（0xAABBGGRR） ----------
+    back_color: 0xF0282828                  # 半透明深灰背景
+    candidate_text_color: 0xFFFFFFFF        # 普通候选词文字（白）
+    comment_text_color: 0xFFBBBBBB          # 注释/提示词文字（浅灰）
+    label_color: 0xFFAAAAAA                 # 候选序号颜色（浅灰）
+    hilited_candidate_back_color: 0xFF007AFF  # 高亮候选背景（RGB #FF7A00 搜狗橙）
+    hilited_candidate_text_color: 0xFFFFFFFF  # 高亮候选文字（白）
+    hilited_comment_text_color: 0xFFFFFFFF    # 高亮注释文字（白）
+    hilited_candidate_label_color: 0xFFFFFFFF # 高亮序号颜色（白）
+    text_color: 0xFFDDDDDD                  # 编码区文字颜色
+    hilited_text_color: 0xFFFFFFFF          # 高亮编码文字颜色
